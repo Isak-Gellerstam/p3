@@ -21,10 +21,11 @@
 
 
 
-
+from colors import colors
 from msvcrt import getwch
 import modules as mod
 
+# ser till att alt börgar på noll
 wins = 0
 losses = 0
 ties = 0
@@ -40,7 +41,7 @@ while True:
     if choice == "QUIT":
         break
 
-    elif choice == "NEW":
+    elif choice == "NEW":      #nollsteller scoren och börgar om på nytt
         wins = 0
         losses = 0
         ties = 0
@@ -70,5 +71,5 @@ while True:
         mod.print_score(wins, losses, ties, total_rounds)
 
     else:
-        print("Invalid choice")
+        print(f"{colors.RED}Invalid choice{colors.DEFAULT}")
         continue
